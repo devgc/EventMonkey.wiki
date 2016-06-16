@@ -48,3 +48,7 @@ https://pypi.python.org/pypi/progressbar2
 
 ## Output
 Stores records into a SQLite database. Also, has the option to send records to Elastic for indexing. View [output page](Output)
+
+## Example
+Search for a devices serial number!
+
