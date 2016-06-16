@@ -50,5 +50,6 @@ https://pypi.python.org/pypi/progressbar2
 Stores records into a SQLite database. Also, has the option to send records to Elastic for indexing. View [output page](Output)
 
 ## Example
-Search for a devices serial number!
+Search for a devices' serial number!
+![Image of Device Serial Number Search](https://github.com/devgc/EventMonkey/blob/master/examples/SearchDeviceSerial.png)
 
