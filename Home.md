@@ -36,6 +36,10 @@ https://github.com/log2timeline/l2tbinaries
 https://github.com/libyal/libevtx<br/>
 https://github.com/libyal/libevt<br/>
 
+- PyYAML
+ - Get the compiled binaries:<br/>
+http://pyyaml.org/wiki/PyYAML
+
 - lxml
  - `pip install lxml`
 
